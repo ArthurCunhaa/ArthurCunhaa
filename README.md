@@ -1,4 +1,4 @@
-# Olá, eu sou o Arthur 👋
+# Olá, eu sou o Arthur 
 
 Estudante de **Ciência da Computação na UFMA** (São Luís, MA), com formação técnica em Administração pelo IFMA.
 Gosto de transformar dados em respostas e de resolver problemas com código. Procuro meu primeiro **estágio** em tecnologia ou dados.
